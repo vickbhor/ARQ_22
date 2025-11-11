@@ -1,0 +1,6 @@
+Flask==2.3.0
+flask-mysql-connector
+flask-cors==4.0.0
+scikit-learn
+pandas
+numpy

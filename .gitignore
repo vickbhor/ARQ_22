@@ -1,0 +1,26 @@
+--- Python / Flask Backend ---
+
+/backend/venv/
+pycache/
+*.pyc
+
+--- Node.js / React Native ---
+
+/mobile/node_modules/
+node_modules/
+.expo/
+npm-debug.log
+yarn-error.log
+
+--- Android Build Files ---
+
+/mobile/android/app/build/
+/mobile/android/build/
+/mobile/android/local.properties
+local.properties
+
+--- IDE / OS Files ---
+
+.vscode/
+.idea/
+.DS_Store
